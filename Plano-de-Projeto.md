@@ -1,4 +1,9 @@
-# 1. Responsabilidades do Projeto
+# 1. Escopo do Projeto
+
+O CNES (Cadastro Nacional de Estabelecimentos de Saúde) tem como objetivo fornecer uma base para operacionalizar os Sistemas de Informações em Saúde, sendo estes imprescindíveis a um gerenciamento eficaz e eficiente do SUS.	
+O projeto, criado pelos estudantes de Engenharia de Software da UFG, tem como objetivo realizar a criação de um componente para abstrair o consumo ao WebService do DataSUS relacionado ao CNES (Cadastro Nacional de Estabelecimentos de Saúde).
+
+# 2. Responsabilidades do Projeto
 
 Para o projeto ser desenvolvido, os seguintes participantes estão envolvidos:
 
@@ -13,7 +18,7 @@ Rony Nogueira    | 201406318        | _Gerente de Projeto_   | Aluno do 7º Peri
 ---------
 _Lembrando que todos trabalham nas demais áreas além daquela em que é responsável._
 
-# 2. Análise de Viabilidade
+# 3. Análise de Viabilidade
 
 A criação de um componente para o consumo aos dados do DataSUS é de grande 
 importância para softwares e sistemas que criam soluções para área de saúde pública.
@@ -21,7 +26,7 @@ A análise foi realizada levando em consideração os recursos físicos (hardwar
 para que o componente possa utilizar os serviços do CNES. Existe a viabilidade para a criação do componente,
 do ponto de vista computacional e financeiro, pois os recursos necessários para a utilização são gratuitos.
 
-# 3. Recursos de desenvolvimento
+# 4. Recursos de desenvolvimento
 
 Neste projeto são utilizadas as seguintes ferramentas:
 
