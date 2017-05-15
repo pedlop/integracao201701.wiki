@@ -38,3 +38,9 @@ Neste projeto são utilizadas as seguintes ferramentas:
 |IntelliJ IDEA | IDE de desenvolvimento|
 |Maven | Ferramenta de Dependências |
 |JavaDoc| Ferramenta de Documentação de Código Java|
+
+# 5. Dados Relevantes do Projeto 
+
+Para a utilização do componente é necessário possuir as credenciais de acesso ao WebService do DataSUS. As credenciais
+podem ser solicitadas [clicando aqui]() ou através do link [http://datasus.saude.gov.br/interoperabilidade/catalogo-de-servicos](http://datasus.saude.gov.br/interoperabilidade/catalogo-de-servicos).
+Para a utilização do componente siga os passos descritos [neste link]().
