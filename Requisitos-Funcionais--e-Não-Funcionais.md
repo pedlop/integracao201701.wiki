@@ -13,4 +13,4 @@ Requisitos Não Funcionais
 
 Código Requisito | Descrição
 ----------------|----------
-RNF-01| Implementar alguma estratégia de tolerância a falhas em caso da falta do serviço de internet o queda do web-service.
+RNF-01| Implementar alguma estratégia de tolerância a falhas em caso da falta do serviço de internet ou queda do web-service.
