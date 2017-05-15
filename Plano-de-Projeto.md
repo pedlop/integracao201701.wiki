@@ -20,3 +20,14 @@ importância para softwares e sistemas que criam soluções para área de saúde
 A análise foi realizada levando em consideração os recursos físicos (hardware) e recursos de software,
 para que o componente possa utilizar os serviços do CNES. Existe a viabilidade para a criação do componente,
 do ponto de vista computacional e financeiro, pois os recursos necessários para a utilização são gratuitos.
+
+# 3. Recursos de desenvolvimento
+
+Neste projeto são utilizadas as seguintes ferramentas:
+
+| Ferramenta | Finalidade |
+|--------|--------|
+|Git| Controle de Versão |
+|GitHub | Servidor de Controle de Versão|
+|WhatsApp | Comunicação diária da equipe|
+|IntelliJ IDEA | IDE de desenvolvimento|
