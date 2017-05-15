@@ -12,3 +12,11 @@ Raphael Ferreira | 201400171        | _Programador_   | Aluno do 7º Periodo de 
 Rony Nogueira    | 201406318        | _Gerente de Projeto_   | Aluno do 7º Periodo de Eng. de Software|
 ---------
 _Lembrando que todos trabalham nas demais áreas além daquela em que é responsável._
+
+# 2. Análise de Viabilidade
+
+A criação de um componente para o consumo aos dados do DataSUS é de grande 
+importância para softwares e sistemas que criam soluções para área de saúde pública.
+A análise foi realizada levando em consideração os recursos físicos (hardware) e recursos de software,
+para que o componente possa utilizar os serviços do CNES. Existe a viabilidade para a criação do componente,
+do ponto de vista computacional e financeiro, pois os recursos necessários para a utilização são gratuitos.
