@@ -1,1 +1,1 @@
-Welcome to the integracao201701 wiki!
+Nesta Wiki você encontrará a descrição do projeto, requisitos, pessoas envolvidas, entre outras informações sobre o projeto da disciplina de integração. 
