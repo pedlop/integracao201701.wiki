@@ -1,4 +1,5 @@
-##1 Responsabilidades
+# 1. Responsabilidades do Projeto
+
 Para o projeto ser desenvolvido, os seguintes participantes estão envolvidos:
 
 Nome             |    Matrícula     |            Responsável           |  Competências
