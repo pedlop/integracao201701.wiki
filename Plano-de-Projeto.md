@@ -36,3 +36,5 @@ Neste projeto são utilizadas as seguintes ferramentas:
 |GitHub | Servidor de Controle de Versão|
 |WhatsApp | Comunicação diária da equipe|
 |IntelliJ IDEA | IDE de desenvolvimento|
+|Maven | Ferramenta de Dependências |
+|JavaDoc| Ferramenta de Documentação de Código Java|
