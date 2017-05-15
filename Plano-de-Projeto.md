@@ -1,7 +1,7 @@
 # 1. Escopo do Projeto
 
 O CNES (Cadastro Nacional de Estabelecimentos de Saúde) tem como objetivo fornecer uma base para operacionalizar os Sistemas de Informações em Saúde, sendo estes imprescindíveis a um gerenciamento eficaz e eficiente do SUS.	
-O projeto, criado pelos estudantes de Engenharia de Software da UFG, tem como objetivo realizar a criação de um componente para abstrair o consumo ao WebService do DataSUS relacionado ao CNES (Cadastro Nacional de Estabelecimentos de Saúde).
+O projeto, elaborado pelos estudantes de Engenharia de Software da UFG, tem como objetivo realizar a criação de um componente para abstrair o consumo ao WebService do DataSUS relacionado ao CNES (Cadastro Nacional de Estabelecimentos de Saúde).
 
 # 2. Responsabilidades do Projeto
 
